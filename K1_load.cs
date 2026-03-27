@@ -54,7 +54,7 @@ namespace K1_Stages
         private bool Filevalidation()
         {
             string fg_name = cmb_capacity.Text;
-            string stage_name = lbl_stage_load.Text;
+            string stage_name = "K3";
 
 
             var lstfgappdetails = dbConnection.get_app_Name(fg_name, stage_name); // Load file details from DB
@@ -150,7 +150,7 @@ namespace K1_Stages
             try
             {
 
-                string stageval = lbl_stage_load.Text;
+                string stageval = "K3";
                 string Product_model = cmb_prdctModel.Text == "M.2" ? "1" : "2";
                 var listNos = dbConnection.getcapacity(stageval, Product_model);
                 suppressCapacityEvent = true;
@@ -182,7 +182,7 @@ namespace K1_Stages
             cmb_capacity.Enabled = false;
             string stage = cmb_stage.Text;
             string capacity = cmb_capacity.Text;
-            filepath = dbConnection.GetFilePathdetail(lbl_stage_load.Text, cmb_capacity.Text);
+            filepath = dbConnection.GetFilePathdetail("K3", cmb_capacity.Text);
             if (!string.IsNullOrEmpty(filepath) || filepath != "1")
             {
 
@@ -203,7 +203,7 @@ namespace K1_Stages
         private void btn_start_Click(object sender, EventArgs e)
         {
 
-            string stage = lbl_stage_load.Text;
+            string stage = "K3";
             string Prduct_model = cmb_prdctModel.Text;
             string fg = cmb_capacity.Text;
             string emp_id = txt_empid.Text;

@@ -211,7 +211,7 @@
             lbl_app_id.Name = "lbl_app_id";
             lbl_app_id.Size = new Size(101, 44);
             lbl_app_id.TabIndex = 4;
-            lbl_app_id.Text = "260";
+            lbl_app_id.Text = "288";
             lbl_app_id.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // lbl_hdr_app_id
@@ -252,11 +252,11 @@
             lblstagename.AutoSize = true;
             lblstagename.Font = new Font("Bahnschrift Condensed", 27.75F, FontStyle.Bold);
             lblstagename.ForeColor = Color.White;
-            lblstagename.Location = new Point(452, 8);
+            lblstagename.Location = new Point(408, 8);
             lblstagename.Name = "lblstagename";
-            lblstagename.Size = new Size(68, 68);
+            lblstagename.Size = new Size(164, 68);
             lblstagename.TabIndex = 1;
-            lblstagename.Text = "K1";
+            lblstagename.Text = "K3_OBA";
             // 
             // lbl_qty
             // 
@@ -386,7 +386,7 @@
             Controls.Add(lbl_filepathvalue);
             Controls.Add(pictureBox1);
             Name = "k_stage";
-            Text = "K1";
+            Text = "K3_OBA";
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ((System.ComponentModel.ISupportInitialize)pic_status).EndInit();
             app_name_lbl.ResumeLayout(false);
