@@ -864,7 +864,7 @@ namespace K1_Stages
 
                 if (!m.Success)
                     return;
-                capacity = fgno; station = "K1";
+                capacity = fgno; station = "K3";
                 string port = m.Groups[2].Value;
                 string start = m.Groups[3].Value;
                 string end = m.Groups[4].Value;
@@ -954,15 +954,15 @@ namespace K1_Stages
                     {
                         //var qc = new k_stage(stage_N, Gtype,app_name,app_path,fgno,emp_id,emp_name,firmware_name, filePath);
                         boardfail = false;
-                        currentStage.SQL_Upload(serial, boardfail, "Passed at K1");
-                        currentStage.lbl_result.Text = $"Serial no: {serial} \n Pass in K1 stage";
+                        currentStage.SQL_Upload(serial, boardfail, "Passed at K3_OBA");
+                        currentStage.lbl_result.Text = $"Serial no: {serial} \n Pass in K3_OBA stage";
                         currentStage.lbl_result.BackColor = Color.Green;
                         currentStage.lbl_result.ForeColor = Color.White;
                         currentStage.txt_SN.Clear();
-                        currentStage.Fill_Response_Data($"Serial no: {serial} is Pass in K1 stage");
-                        popup.ShowDialogMessage($"{serial} -- {status} at K1", displayColor, Color.White, false);
-                        writestatusMessage($"(Serial No: {serial}-- Capacity: {capacity} is Pass in K1", "Board status");
-                        currentStage.Fill_Response_Data($"(Serial No: {serial}-- Capacity: {capacity} is Pass in K1");
+                        currentStage.Fill_Response_Data($"Serial no: {serial} is Pass in K3_OBA stage");
+                        popup.ShowDialogMessage($"{serial} -- {status} at K3_OBA", displayColor, Color.White, false);
+                        writestatusMessage($"(Serial No: {serial}-- Capacity: {capacity} is Pass in K3_OBA", "Board status");
+                        currentStage.Fill_Response_Data($"(Serial No: {serial}-- Capacity: {capacity} is Pass in K3_OBA");
 
                         if (currentStage.App_Name == "SM2268XT2_MPTool.exe")
                         {
@@ -979,14 +979,14 @@ namespace K1_Stages
                     else
                     {
                         boardfail = true;
-                        currentStage.SQL_Upload(serial, boardfail, "Failed at K1");
-                        currentStage.lbl_result.Text = $"Serial no: {serial} \n FAIL in K1 stage";
+                        currentStage.SQL_Upload(serial, boardfail, "Failed at K3_OBA");
+                        currentStage.lbl_result.Text = $"Serial no: {serial} \n FAIL in K3_OBA stage";
                         currentStage.lbl_result.BackColor = Color.Red;
                         currentStage.lbl_result.ForeColor = Color.White;
                         currentStage.txt_SN.Clear();
-                        currentStage.Fill_Response_Data($"Serial no: {serial} is FAIL in K1 stage");
-                        popup.ShowDialogMessage($"{serial} -- {status} at K1", displayColor, Color.White, false);
-                        writestatusMessage($"(Serial No: {serial}-- Capacity: {capacity} is fail in K1", "Board status");
+                        currentStage.Fill_Response_Data($"Serial no: {serial} is FAIL in K3_OBA stage");
+                        popup.ShowDialogMessage($"{serial} -- {status} at K3_OBA", displayColor, Color.White, false);
+                        writestatusMessage($"(Serial No: {serial}-- Capacity: {capacity} is fail in K3_OBA", "Board status");
                         //var instance = new k_stage(stage_N, Gtype, app_name, app_path, fgno, emp_id, emp_name, filePath, firmware_name);
 
                         if (currentStage.App_Name == "SM2268XT2_MPTool.exe")
@@ -1581,7 +1581,7 @@ namespace K1_Stages
                 Directory.CreateDirectory(systemPath);
             }
 
-            string StatusLog = String.Format(@"{0}\{1}.txt", systemPath, "K1_Logs");
+            string StatusLog = String.Format(@"{0}\{1}.txt", systemPath, "K3_OBA_Logs");
             using (StreamWriter statLogs = new StreamWriter(StatusLog, true))
             {
                 statLogs.WriteLine("--------------------------------------------------------------------------------------------------------------------" + Environment.NewLine);

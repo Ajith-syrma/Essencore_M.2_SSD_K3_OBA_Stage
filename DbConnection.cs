@@ -60,7 +60,7 @@ namespace K1_Stages
                 using (SqlCommand cmd = new SqlCommand("pro_update_result_stat", Essencore_db))
                 {
                     cmd.CommandType = CommandType.StoredProcedure;
-                    cmd.Parameters.AddWithValue("@Stage", "K1");
+                    cmd.Parameters.AddWithValue("@Stage", "K3_OBA");
                     cmd.Parameters.AddWithValue("@serial_no", serial);
                     cmd.Parameters.AddWithValue("@model", model);
                     cmd.Parameters.AddWithValue("@capacity", capacity);
